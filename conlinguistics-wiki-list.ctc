@@ -1,4 +1,4 @@
-790x17,日本語圏の人工言語の一覧表 Cotec変換済みデータ,"みかぶる (Mikanixonable), かえる (kaeru2193), 人工言語学Wiki上の記事編集者",2024-03-09T00:00:00.000Z,2026-10-01T03:10:20.156Z,CC BY-SA 4.0,"© みかぶる (Mikanixonable), かえる (kaeru2193), 人工言語学Wiki上の記事編集者 under CC BY-SA 4.0",0
+791x17,日本語圏の人工言語の一覧表 Cotec変換済みデータ,"みかぶる (Mikanixonable), かえる (kaeru2193), 人工言語学Wiki上の記事編集者",2024-03-09T00:00:00.000Z,2026-12-13T14:24:21.637Z,CC BY-SA 4.0,"© みかぶる (Mikanixonable), かえる (kaeru2193), 人工言語学Wiki上の記事編集者 under CC BY-SA 4.0",0
 messier,name,kanji,desc,creator,period,site,twitter,dict,grammar,world,category,moyune,cla,part,example,script
 Any,Array[NString],Array[NString],Array[NString],Array[NString],DateRange,Array[Url],Array[Url],Array[NString],Array[NString],Array[NString],"Array[Union[Pair[NString,NString],NString]]",Array[MoyuneClass],Array[LangCode],Any,Array[NString],Array[NString]
 ,3CL,,英単語を縮めた三文字で意味を伝える国際補助語,,2004-2006,https://web.archive.org/web/20061209210102/http://members.goo.ne.jp/home/3cl/ サイト2: https://web.archive.org/web/20041010133035/http://www.geocities.co.jp/SiliconValley/3338/サイト3: https://web.archive.org/web/20041031105937/http://www.geocities.co.jp/SiliconValley/3338/page019.html文法: https://web.archive.org/web/20050128142511/http://www.geocities.co.jp/SiliconValley/3338/page006.html,,,,,国際補助語,,,,,
@@ -7,7 +7,7 @@ Any,Array[NString],Array[NString],Array[NString],Array[NString],DateRange,Array[
 ,フュトル,嘘語,,㆑,2020,https://yheuhtozr.gitlab.io/ 文法: https://yheuhtozr.gitlab.io/grammar/,https://twitter.com/Wartemeinnicht,,,,CLA v3:~_yh_~_aii,,,,,
 ,暁語,暁語,,暁理,2020-2022,https://migdal.jp/gyoh_learnlearn/%E6%9A%81%E9%80%A3%E5%90%88%E5%85%B1%E5%92%8C%E5%9B%BD%E3%81%A3%E3%81%A6%E4%BD%95-3hpm,https://twitter.com/gyoh_learnlearn,,,,芸術言語;CLA v3:go_gy_grx_ghr,,,,,
 ,カロス語;Kalos Language,,twitterユーザのKalos氏( https://twitter.com/Puomiaviq )がツイートに用いる言語。作者は日本語で情報を発表していないが、日本語圏の人工言語趣味者によって情報がまとめられ、仮に「カロス語」と呼ばれている。,Kalos,2023,https://migdal.miraheze.org/wiki/%E3%82%AB%E3%83%AD%E3%82%B9%E8%AA%9E,https://twitter.com/Puomiaviq,,,,未解読言語,,,,,
-,エレギア語,,,たーなっぷ,2023,https://twitter.com/WFTurnip/status/1722017655165726862,,,,,,,,,,
+,イナールズィーラ語,,辞典: https://wfturnip.github.io/website/creative/dictionary/dictionary.html,たーなっぷ,2023,,,,,,,,,,,
 ,アクラムス語,,佐藤陽花氏のツイートで言及される,,2021-2022,https://twitter.com/Distr_to_Yonder/status/1452993416476901400,,,,,,,,,,
 ,u_lang,,,efal,2023,https://migdal.jp/u_ 文法: https://migdal.jp/u_/ulang-%E6%96%87%E6%B3%95%E6%A6%82%E8%A6%81-10-54o3,https://twitter.com/uosakana_u,,,,アプリオリ言語,,,,,
 ,ウリアヂェオ語,,ZpDICの辞書で存在が確認できる言語。,arkh9,2023,,,https://zpdic.ziphil.com/dictionary/1367,,,,,,,,
@@ -666,7 +666,7 @@ Any,Array[NString],Array[NString],Array[NString],Array[NString],DateRange,Array[
 ,全ての語がアカウント名由来の言語,,想像地図(想像地図の人氏による架空地図プロジェクト)では、アカウント名を地名化する贈名文化があり、それにインスピレーションを受け、アカウント名を単語として言語を作ろうと試みた,ンソピハ;Nsopikha,2023,https://migdal.jp/nsopikha/%E5%85%A8%E3%81%A6%E3%81%AE%E8%AA%9E%E3%81%8C%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E5%90%8D%E7%94%B1%E6%9D%A5%E3%81%AE%E8%A8%80%E8%AA%9E%E3%81%AE%E5%8D%98%E8%AA%9E%E9%9B%86%E6%9C%80%E7%B5%82%E6%9B%B4%E6%96%B0-7-%E6%9C%88-19-%E6%97%A5-2m3i,https://twitter.com/nsopikha,,,,実験的言語,,,,,
 ,ヒンネ語,,,ンソピハ;Nsopikha,2020-2023,https://twitter.com/nsopikha/status/1737759813696905619,https://twitter.com/nsopikha,,,,,,,,,
 ,bia muin;ビアムイン,,パニパニ（単語数17）に触発された単語数60程度のミニマル言語。SOV-NAで孤立語,stm530;satemo,2023,https://migdal.jp/stm___/%E3%83%91%E3%83%8B%E3%83%91%E3%83%8B%E3%81%AB%E8%A7%A6%E7%99%BA%E3%81%95%E3%82%8C%E3%83%88%E3%82%AD%E3%83%9D%E3%83%8A%E3%82%92%E5%8F%82%E8%80%83%E3%81%AB%E3%81%97%E3%81%A6%E5%8D%98%E8%AA%9E%E6%95%B0%E3%81%AE%E5%B0%91%E3%81%AA%E3%81%95%E3%81%A8%E8%A1%A8%E7%8F%BE%E3%81%AE%E5%A4%9A%E3%81%95%E3%82%92%E3%81%82%E3%82%8B%E7%A8%8B%E5%BA%A6%E4%B8%A1%E7%AB%8B%E3%81%97%E3%81%9F%E8%A8%80%E8%AA%9E%E3%82%92%E4%BD%9C%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%9F-2il4 辞書: https://zpdic.ziphil.com/dictionary/biamuin,https://twitter.com/stm530,,,,ミニマル言語;モユネ分類:INT/EXP/PHI/REA/CIN/GEN/SON/LIT/SER/TOL/FIX,,,,,
-,人工言語マンミノ,,,万民語くん,2023,https://manmino.github.io/learn-trosel/ サイト2: https://manmino.github.io/learn-muppo/,,,,,,,,,,
+,萬民語,,,万民語くん,2023,https://manmino.github.io/learn-trosel/ サイト2: https://manmino.github.io/learn-muppo/,,,,,,,,,,
 ,怪レい日本语;怪しい日本語,,日本語の文字を形の似た別の字に置き換える換字暗号に近いが、文体も変わる。,中國の怪レい日本语bot,2018-2023,https://twitter.com/correctJP,https://twitter.com/correctJP,,,,ネタ言語,,,,,
 ,ネサルゼルデ語,,,Nihil,2020-2023,https://twitter.com/Nihil_2000 文法: https://drive.google.com/file/d/1m_9GrAuahcxPaF3_lQLOl9JbN4D4ug8X/view 辞書: https://zpdic.ziphil.com/dictionary/nefhalzerde,https://twitter.com/Nihil_2000,,,,CLA v3:~_ne_klt_nhl,,,,,
 ,イモレギ語_Imoregie,,,れぎすたん,2022-2023,https://twitter.com/Regii_ptt_llll,https://zpdic.ziphil.com/dictionary/Ped_Imoregie_hap,,,,,,,,,
@@ -791,3 +791,4 @@ Any,Array[NString],Array[NString],Array[NString],Array[NString],DateRange,Array[
 ,ヨコガナ,,日本語をラテン文字の如く横書きで表記する書記体系,橘榛名;Misskey.io: https://misskey.io/@ta_haruna,2019?,https://c4se.hatenablog.com/entry/2019/08/11/234422,,,,,,,,,,
 ,Aemondo (アエモンド語),,エスペラントを基盤に、SVO語順固定と標識語で「前方予測性」を高めた国際補助語。,ぴぴ いちろ (PIPI icxiro);Twitter: https://x.com/icxiro,2026/5/13,https://aemondo.pages.dev/,,https://zpdic.ziphil.com/dictionary/aemondo,,,国際補助語,,,,,
 ,悪党語（あくとうご）,,悪党共和国で話されているという設定。,悪党セプテット,2026/7/14,,,https://zpdic.ziphil.com/dictionary/akutogo,,悪党共和国,アプリオリ言語;モユネ分類:NAT/IMG/SER,,,,,
+,シャルトラフ語,,,shltraf,2026/9/25,,,https://zpdic.ziphil.com/dictionary/shltrafin,,,国際補助語;モユネ分類:INT/CIN/SON/LIT/FIX/PUB,,,,,
